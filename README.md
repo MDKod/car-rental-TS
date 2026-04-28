@@ -28,4 +28,4 @@ Bu proje aşağıdaki açık veri API’sini kullanmaktadır:
 
 
 
-![gif](/public/gif.mp4)
+![gif](/public/gif.gif)
